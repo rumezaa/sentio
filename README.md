@@ -73,3 +73,4 @@ javafx.controls,javafx.fxml -jar sentio.jar
 ### Your dope authors
 Rumeza Fatima, Subomi Ibitowa, Favour Iheanyichukwu
 
+# sentio
